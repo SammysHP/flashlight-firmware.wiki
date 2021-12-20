@@ -1,0 +1,43 @@
+# Looking for modifications of Anduril?
+
+This is an overview over most of my modifications to Anduril. *Some branches may contain more than one commit*, so make sure to merge the full branch or get patches for all commits.
+
+
+## Maintained patches
+
+- **astrolux-ft03-anduril2**<br>
+  Hardware definitions and configuration for Astrolux FT03.
+- **aux-blink-fix**<br>
+  Fix issue with wrong aux LED intensity directly after releasing button in lockout.
+- **aux-preview-high**<br>
+  Always use high brightness for aux LED configuration. Makes it easier to see the color.
+- **lockout-manual-memory**<br>
+  If manual/hybrid memory is enabled, use it consistently in lockout and reset hybrid memory when entering lockout.
+- **momentary-turbo**<br>
+  Allow to use turbo in momentary mode (5C).
+- **more-aux-patterns**<br>
+  Add more aux LED patterns like short low intensity blinks, short high intensity blinks or no aux LEDs at all (but keep the switch LED enabled).
+- **ramp-border-delay-anduril2**<br>
+  You have noticed the blip when ramping up and down on some lights, right? It marks the switchover from one to the other channel. But it's almost impossible to stop right at the threshold. Well, this patch adds a little pause at the switchover so that you can stay at the maximum level of that channel.
+- **save-tint-optional**<br>
+  By default the tint is automatically saved on every change so that it can be restored after swapping the battery. But this is not the case for the brightness level! Why this inconsistency? AFAIk it was by user requests. Anyway, this patch adds the possibility to disable saving the tint so that it will be reset to the default value after mechanical lockout.
+- **smooth-sunset-v2**<br>
+  Makes sunset mode much smoother (still not perfectly smooth, but it doesn't skip ramp levels as before).
+
+
+## Experimental / WIP
+
+- **stepped-tint-ramping**<br>
+  Stepped tint ramping similar to stepped brightness levels with configurable number of steps (0: smooth ramping, 1: all channels same intensity, 2: toggle between CH1 and CH2, 3+: number of steps).
+
+
+## Obsolete
+
+- **2c-turbo-config**<br>
+  Add global option to define what should happen on 2C (turbo vs. ceiling). Now included in Anduril 2.
+- **autolock-configurable**<br>
+  The first implementation of the autolock feature. Lock the light automatically after a configurable time of inactivity. Now included in Anduril 2.
+- **moon-dont-ramp-up**<br>
+  Add global option to define what happens after entering moon mode. By default Anduril automatically starts to ramp up after a short delay. Now you can disable this to stay at moon until you release the switch and press it again. Now included in Anduril 2.
+- **shorter-unreverse-time**<br>
+  Reduce the autoreverse timeout after releasing the button while ramping. Now it was removed upstream.
