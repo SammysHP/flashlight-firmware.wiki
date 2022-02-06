@@ -16,7 +16,7 @@ This is an overview over most of my modifications to Anduril. *Some branches may
 - **[momentary-turbo](https://github.com/SammysHP/flashlight-firmware/tree/momentary-turbo)**<br>
   Allow to use turbo in momentary mode (5C).
 - **[more-aux-patterns](https://github.com/SammysHP/flashlight-firmware/tree/more-aux-patterns)**<br>
-  Add more aux LED patterns like short low intensity blinks, short high intensity blinks or no aux LEDs at all (but keep the switch LED enabled).
+  Add more aux LED patterns like short low intensity blinks, short high intensity blinks or no aux LEDs at all (but keep the switch LED enabled). Works for classic and RGB aux LEDs.
 - **[ramp-border-delay-anduril2](https://github.com/SammysHP/flashlight-firmware/tree/ramp-border-delay-anduril2)**<br>
   You have noticed the blip when ramping up and down on some lights, right? It marks the switchover from one to the other channel. But it's almost impossible to stop right at the threshold. Well, this patch adds a little pause at the switchover so that you can stay at the maximum level of that channel.
 - **[save-tint-optional](https://github.com/SammysHP/flashlight-firmware/tree/save-tint-optional)**<br>
@@ -40,4 +40,4 @@ This is an overview over most of my modifications to Anduril. *Some branches may
 - **[moon-dont-ramp-up](https://github.com/SammysHP/flashlight-firmware/tree/moon-dont-ramp-up)**<br>
   Add global option to define what happens after entering moon mode. By default Anduril automatically starts to ramp up after a short delay. Now you can disable this to stay at moon until you release the switch and press it again. Now included in Anduril 2.
 - **[shorter-unreverse-time](https://github.com/SammysHP/flashlight-firmware/tree/shorter-unreverse-time)**<br>
-  Reduce the autoreverse timeout after releasing the button while ramping. Now it was removed upstream.
+  Reduce the autoreverse timeout after releasing the button while ramping. Now it was improved upstream.
