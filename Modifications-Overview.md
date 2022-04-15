@@ -5,8 +5,6 @@ This is an overview over most of my modifications to Anduril. *Some branches may
 
 ## Maintained patches
 
-- **[astrolux-ft03-anduril2](https://github.com/SammysHP/flashlight-firmware/tree/astrolux-ft03-anduril2)**<br> 
-  Hardware definitions and configuration for Astrolux FT03.
 - **[aux-blink-fix](https://github.com/SammysHP/flashlight-firmware/tree/aux-blink-fix)**<br>
   Fix issue with wrong aux LED intensity directly after releasing button in lockout.
 - **[aux-preview-high](https://github.com/SammysHP/flashlight-firmware/tree/aux-preview-high)**<br>
@@ -35,6 +33,8 @@ This is an overview over most of my modifications to Anduril. *Some branches may
 
 - **[2c-turbo-config](https://github.com/SammysHP/flashlight-firmware/tree/2c-turbo-config)**<br>
   Add global option to define what should happen on 2C (turbo vs. ceiling). Now included in Anduril 2.
+- **[astrolux-ft03-anduril2](https://github.com/SammysHP/flashlight-firmware/tree/astrolux-ft03-anduril2)**<br> 
+  Hardware definitions and configuration for Astrolux FT03. Now implemented upstream as *Mateminco MT35 Mini*.
 - **[autolock-configurable](https://github.com/SammysHP/flashlight-firmware/tree/autolock-configurable)**<br>
   The first implementation of the autolock feature. Lock the light automatically after a configurable time of inactivity. Now included in Anduril 2.
 - **[moon-dont-ramp-up](https://github.com/SammysHP/flashlight-firmware/tree/moon-dont-ramp-up)**<br>
