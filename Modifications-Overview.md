@@ -21,12 +21,13 @@ This is an overview over most of my modifications to Anduril. *Some branches may
   By default the tint is automatically saved on every change so that it can be restored after swapping the battery. But this is not the case for the brightness level! Why this inconsistency? AFAIk it was by user requests. Anyway, this patch adds the possibility to disable saving the tint so that it will be reset to the default value after mechanical lockout.
 - **[smooth-sunset-v2](https://github.com/SammysHP/flashlight-firmware/tree/smooth-sunset-v2)**<br>
   Makes sunset mode much smoother (still not perfectly smooth, but it doesn't skip ramp levels as before).
+- **[stepped-tint-ramping](https://github.com/SammysHP/flashlight-firmware/tree/stepped-tint-ramping)**<br>
+  Stepped tint ramping similar to stepped brightness levels with configurable number of steps (0: smooth ramping, 1: all channels same intensity, 2: toggle between CH1 and CH2, 3+: number of steps).
 
 
 ## Experimental / WIP
 
-- **[stepped-tint-ramping](https://github.com/SammysHP/flashlight-firmware/tree/stepped-tint-ramping)**<br>
-  Stepped tint ramping similar to stepped brightness levels with configurable number of steps (0: smooth ramping, 1: all channels same intensity, 2: toggle between CH1 and CH2, 3+: number of steps).
+NONE
 
 
 ## Obsolete
