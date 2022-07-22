@@ -15,11 +15,11 @@ This is an overview over most of my modifications to Anduril. *Some branches may
   Allow to use turbo in momentary mode (5C).
 - **[more-aux-patterns](https://github.com/SammysHP/flashlight-firmware/tree/more-aux-patterns)**<br>
   Add more aux LED patterns like short low intensity blinks, short high intensity blinks or no aux LEDs at all (but keep the switch LED enabled). Works for classic and RGB aux LEDs.
-- **[ramp-border-delay-anduril2](https://github.com/SammysHP/flashlight-firmware/tree/ramp-border-delay-anduril2)**<br>
+- **[ramp-border-delay](https://github.com/SammysHP/flashlight-firmware/tree/ramp-border-delay)**<br>
   You have noticed the blip when ramping up and down on some lights, right? It marks the switchover from one to the other channel. But it's almost impossible to stop right at the threshold. Well, this patch adds a little pause at the switchover so that you can stay at the maximum level of that channel.
 - **[save-tint-optional](https://github.com/SammysHP/flashlight-firmware/tree/save-tint-optional)**<br>
   By default the tint is automatically saved on every change so that it can be restored after swapping the battery. But this is not the case for the brightness level! Why this inconsistency? AFAIk it was by user requests. Anyway, this patch adds the possibility to disable saving the tint so that it will be reset to the default value after mechanical lockout.
-- **[smooth-sunset-v2](https://github.com/SammysHP/flashlight-firmware/tree/smooth-sunset-v2)**<br>
+- **[smooth-sunset](https://github.com/SammysHP/flashlight-firmware/tree/smooth-sunset)**<br>
   Makes sunset mode much smoother (still not perfectly smooth, but it doesn't skip ramp levels as before).
 - **[stepped-tint-ramping](https://github.com/SammysHP/flashlight-firmware/tree/stepped-tint-ramping)**<br>
   Stepped tint ramping similar to stepped brightness levels with configurable number of steps (0: smooth ramping, 1: all channels same intensity, 2: toggle between CH1 and CH2, 3+: number of steps).
