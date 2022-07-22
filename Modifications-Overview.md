@@ -3,6 +3,12 @@
 This is an overview over most of my modifications to Anduril. *Some branches may contain more than one commit*, so make sure to merge the full branch or get patches for all commits.
 
 
+## Collection
+
+- **[anduril2-sammyshp](https://github.com/SammysHP/flashlight-firmware/tree/anduril2-sammyshp)**<br>
+  My personal "fork" of Anduril which merges most of my patches. Please keep in mind that it might work differently than the original Anduril, that it might introduce new bugs and that it might change over time. Use at your own risk.
+
+
 ## Maintained patches
 
 - **[aux-blink-fix](https://github.com/SammysHP/flashlight-firmware/tree/aux-blink-fix)**<br>
