@@ -39,6 +39,9 @@ This is an overview over most of my modifications to Anduril. *Some branches may
 - **[anduril-pocket](https://github.com/SammysHP/flashlight-firmware/tree/anduril-pocket)**<br>
   Anduril PocketUI – the pocket-friendly UI. If enabled, many button mappings are shifted and require one press more to activate, for example turn the light on with 2C from off. From off you get a momentary moon mode with 1H and lockout won't have any momentary mode at all. PocketUI can be enabled during runtime.
 
+- **[anduril2-sammyshp-extended](https://github.com/SammysHP/flashlight-firmware/tree/anduril2-sammyshp-extended)**<br>
+  Various experimental patches.
+
 
 ## Obsolete
 
