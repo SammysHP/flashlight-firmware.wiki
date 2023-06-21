@@ -42,6 +42,12 @@ This is an overview over most of my modifications to Anduril. *Some branches may
 - **[anduril2-sammyshp-extended](https://github.com/SammysHP/flashlight-firmware/tree/anduril2-sammyshp-extended)**<br>
   Various experimental patches.
 
+- **[mc-…](https://github.com/SammysHP/flashlight-firmware/branches/all?query=mc-)**<br>
+  Other branches ported to the new `multi-channel` branch. If another branch is not listed here, it might apply without trouble, just try to merge it.
+
+- **[mc-auxmix-channel](https://github.com/SammysHP/flashlight-firmware/tree/mc-auxmix-channel)**<br>
+  Adds RGB aux LEDs as a channel. The color can be configured via 3H.
+
 
 ## Obsolete
 
