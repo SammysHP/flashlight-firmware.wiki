@@ -16,7 +16,7 @@ This is an overview over most of my modifications to Anduril. *Some branches may
 
 - **[aux-blink-fix](https://github.com/SammysHP/flashlight-firmware/tree/aux-blink-fix)**<br>
   Fix issue with wrong aux LED intensity directly after releasing button in lockout.
-- **[aux-preview-high](https://github.com/SammysHP/flashlight-firmware/tree/aux-preview-high)**<br>
+- **[aux-preview-high](https://github.com/SammysHP/flashlight-firmware/tree/aux-preview-high)** (_becoming official soon_)<br>
   Always use high brightness for aux LED configuration. Makes it easier to see the color.
 - **[lockout-manual-memory](https://github.com/SammysHP/flashlight-firmware/tree/lockout-manual-memory)**<br>
   If manual/hybrid memory is enabled, use it consistently in lockout and reset hybrid memory when entering lockout.
