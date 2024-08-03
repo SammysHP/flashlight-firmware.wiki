@@ -2,6 +2,8 @@
 
 This is an overview over most of my modifications to Anduril. *Some branches may contain more than one commit*, so make sure to merge the full branch or get patches for all commits.
 
+**New home of Anduril:** Meanwhile the source code of Anduril was officially migrated to git and GitHub and can be found at [ToyKeeper/anduril](https://github.com/ToyKeeper/anduril). My patches are now maintained in my fork [SammysHP/anduril](https://github.com/SammysHP/anduril), including the [wiki page](https://github.com/SammysHP/anduril/wiki/Modifications-Overview).
+
 
 ## Collection
 
